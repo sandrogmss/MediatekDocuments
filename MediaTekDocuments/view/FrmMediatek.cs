@@ -1449,5 +1449,9 @@ namespace MediaTekDocuments.view
             }
         }
 
+        private void dgvLivresExemplaires_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

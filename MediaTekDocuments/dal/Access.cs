@@ -40,7 +40,7 @@ namespace MediaTekDocuments.dal
             return instance;
         }
 
-        // 🔥 FONCTION LOG
+        
         private void EcrireLog(string message)
         {
             File.AppendAllText("log.txt", DateTime.Now + " : " + message + Environment.NewLine);

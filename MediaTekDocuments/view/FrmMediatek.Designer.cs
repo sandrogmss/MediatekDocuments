@@ -53,6 +53,7 @@ namespace MediaTekDocuments.view
             this.label12 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
             this.grpLivresRecherche = new System.Windows.Forms.GroupBox();
+            this.dgvLivresExemplaires = new System.Windows.Forms.DataGridView();
             this.btnSupprimerLivre = new System.Windows.Forms.Button();
             this.btnLivresAnnulRayons = new System.Windows.Forms.Button();
             this.btnModifierLivre = new System.Windows.Forms.Button();
@@ -184,12 +185,12 @@ namespace MediaTekDocuments.view
             this.label53 = new System.Windows.Forms.Label();
             this.label54 = new System.Windows.Forms.Label();
             this.btnReceptionRechercher = new System.Windows.Forms.Button();
-            this.dgvLivresExemplaires = new System.Windows.Forms.DataGridView();
             this.tabOngletsApplication.SuspendLayout();
             this.tabLivres.SuspendLayout();
             this.grpLivresInfos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pcbLivresImage)).BeginInit();
             this.grpLivresRecherche.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvLivresExemplaires)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvLivresListe)).BeginInit();
             this.tabDvd.SuspendLayout();
             this.grpDvdInfos.SuspendLayout();
@@ -208,7 +209,6 @@ namespace MediaTekDocuments.view
             ((System.ComponentModel.ISupportInitialize)(this.pcbReceptionExemplaireRevueImage)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvReceptionExemplairesListe)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pcbReceptionRevueImage)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvLivresExemplaires)).BeginInit();
             this.SuspendLayout();
             // 
             // tabOngletsApplication
@@ -492,6 +492,17 @@ namespace MediaTekDocuments.view
             this.grpLivresRecherche.TabIndex = 18;
             this.grpLivresRecherche.TabStop = false;
             this.grpLivresRecherche.Text = "Recherches";
+            // 
+            // dgvLivresExemplaires
+            // 
+            this.dgvLivresExemplaires.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvLivresExemplaires.Location = new System.Drawing.Point(11, 345);
+            this.dgvLivresExemplaires.Name = "dgvLivresExemplaires";
+            this.dgvLivresExemplaires.RowHeadersWidth = 51;
+            this.dgvLivresExemplaires.RowTemplate.Height = 24;
+            this.dgvLivresExemplaires.Size = new System.Drawing.Size(1126, 94);
+            this.dgvLivresExemplaires.TabIndex = 37;
+            this.dgvLivresExemplaires.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvLivresExemplaires_CellContentClick);
             // 
             // btnSupprimerLivre
             // 
@@ -1993,16 +2004,6 @@ namespace MediaTekDocuments.view
             this.btnReceptionRechercher.UseVisualStyleBackColor = true;
             this.btnReceptionRechercher.Click += new System.EventHandler(this.btnReceptionRechercher_Click);
             // 
-            // dgvLivresExemplaires
-            // 
-            this.dgvLivresExemplaires.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvLivresExemplaires.Location = new System.Drawing.Point(11, 345);
-            this.dgvLivresExemplaires.Name = "dgvLivresExemplaires";
-            this.dgvLivresExemplaires.RowHeadersWidth = 51;
-            this.dgvLivresExemplaires.RowTemplate.Height = 24;
-            this.dgvLivresExemplaires.Size = new System.Drawing.Size(1126, 94);
-            this.dgvLivresExemplaires.TabIndex = 37;
-            // 
             // FrmMediatek
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -2019,6 +2020,7 @@ namespace MediaTekDocuments.view
             ((System.ComponentModel.ISupportInitialize)(this.pcbLivresImage)).EndInit();
             this.grpLivresRecherche.ResumeLayout(false);
             this.grpLivresRecherche.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvLivresExemplaires)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvLivresListe)).EndInit();
             this.tabDvd.ResumeLayout(false);
             this.grpDvdInfos.ResumeLayout(false);
@@ -2043,7 +2045,6 @@ namespace MediaTekDocuments.view
             ((System.ComponentModel.ISupportInitialize)(this.pcbReceptionExemplaireRevueImage)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvReceptionExemplairesListe)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pcbReceptionRevueImage)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvLivresExemplaires)).EndInit();
             this.ResumeLayout(false);
 
         }
